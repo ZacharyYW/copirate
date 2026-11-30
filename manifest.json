@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Copirate",
+  "version": "1.1",
+  "description": "Detect Gradescope submission pages and run checks on .arr and .rkt submissions.",
+  "action": {
+    "default_title": "Copirate",
+    "default_popup": "src/popup/popup.html"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://*.gradescope.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.gradescope.com/*"],
+      "js": ["src/content/pyret-rules.js", "src/content/content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

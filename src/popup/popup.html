@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copirate</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <h1>Copirate 🦜</h1>
+        <p class="lede">don't take my word as law :)</p>
+      </header>
+
+      <section class="panel">
+        <div id="status" class="status">Checking current tab...</div>
+        <button id="run-checks" class="primary" type="button" disabled>Rescan</button>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">Findings</div>
+        <div id="results" class="results empty">No checks run yet.</div>
+      </section>
+    </main>
+
+    <script src="../content/pyret-rules.js"></script>
+    <script src="./popup.js"></script>
+  </body>
+</html>
